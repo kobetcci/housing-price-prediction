@@ -1,0 +1,5 @@
+name,schema,description
+f_lvr_land_a_build.csv,schema-build.csv,新北市建物不動產買賣
+f_lvr_land_a_land.csv,schema-land.csv,新北市土地不動產買賣
+f_lvr_land_a_park.csv,schema-park.csv,新北市停車場不動產買賣
+f_lvr_land_a.csv,schema-main.csv,新北市不動產買賣
